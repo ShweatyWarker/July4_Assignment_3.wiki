@@ -1,0 +1,1 @@
+&copy; 2025 Nicholas Gibson, all rights reserved.
